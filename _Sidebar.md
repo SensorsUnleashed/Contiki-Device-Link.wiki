@@ -6,7 +6,7 @@
     * Tap Device
 * Hardware Platform
     * Design considerations
-    * Future devices
+    * [Future devices](./Future devices)
     * zb3219PA XBEE Adapter
 * [Debugging](./Debugging)
     * [XDS100v3](./XDS100v3)
