@@ -1,3 +1,6 @@
+This entire wiki is not at all finished. I have prioritized writing what I had in my head, when it was there.
+I will read it all through when I get the time.
+
 I live in an old house with no possibilty to add any advanced bells or wistles. If I want to link one light with another, I'm forced to route physical wires from one light to another. Most often with the wires visible. What I needed was a way to use my old  link two wireless devices, and thats why I came up with this project.
 
 A devices will publish its capabilities, and anyone can link up with it. E.g. a button will publish it self as a toggle button. It will send out 1 for on and 0 for off. Any other devices, can then be paired with the device and act on its on or off events.
