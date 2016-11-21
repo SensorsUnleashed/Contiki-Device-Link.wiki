@@ -1,6 +1,6 @@
-# Howto: Start cooperating with the "Sensors Unleashed project"
+## XDS100v3 setup
 
-This howto is under development., but perhaps it can help you getting startet using: eclipse + xds100v3 + cc2538 + contiki, and hopefully help develop the best personal sensornetwork there is. Period.
+This howto is under development., but perhaps it can help you getting startet using: eclipse + xds100v3 + cc2538 + contiki, and hopefully help us develop the best personal sensor network there is. Period.
 
 ## Flash Programming
 
