@@ -1,5 +1,5 @@
-This entire wiki is not at all finished. I have prioritized writing what I had in my head, when it was there.
-I will read it all through when I get the time.
+**This entire wiki is not at all finished. I have prioritized writing what I had in my head, when it was there.**
+**I will read it all through when I get the time.**
 
 I live in an old house with no possibilty to add any advanced bells or wistles. If I want to link one light with another, I'm forced to route physical wires from one light to another. Most often with the wires visible. What I needed was a way to use my old  link two wireless devices, and thats why I came up with this project.
 
