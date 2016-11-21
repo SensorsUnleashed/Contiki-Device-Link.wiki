@@ -10,5 +10,5 @@
     * Future devices
     * zb3219PA XBEE Adapter
 * Debugging
-    * [XDS100v3](./Debugging)
+    * [XDS100v3](./XDS100v3)
 
