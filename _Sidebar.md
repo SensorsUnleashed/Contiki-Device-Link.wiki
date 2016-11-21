@@ -2,7 +2,7 @@
     * Current status
     * How it works
 * Contiki
-    * APPS: Uart Sensor
+    * [APPS: Uart Sensor](Uart Sensor)
     * Run on Native
     * Tap Device
 * Hardware Platform
