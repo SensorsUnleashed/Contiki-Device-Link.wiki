@@ -1,3 +1,5 @@
+This is a list of devices that is under consideration:  
+
 Puls counter - Mains on/off detector:
 * Uses the radio as its mcu
 * power should be from mains - standby from battery (2032)
