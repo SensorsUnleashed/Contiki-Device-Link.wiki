@@ -1,10 +1,11 @@
-# Uart sensors server
-This is a module, that will make the board ask through uart which resources is availble.
+This document is still in development.
 
-All actions are forwarded to the attached through the uart, and like wise, all readings delivered the other way around.
+This is a contiki APP module, that will make the board ask through the uart which resources is availble.
+
+All actions are forwarded through the uart, and like wise, all readings delivered the other way around.
 
 ## Operation
-When ever sensor device has a new value the uart server gets updated. The radio will not pass these data on, but they will be available if a subscriber asks for its current value through the "get" command.
+Whenever a device has a new value the uart server gets updated. The radio will pass these data on if the update is flagged as an event, else it will be available if a subscriber asks for its current value through the "get" command.
 
 If a subscriber chose to observe a sensor, the sensor will emit new values, based on the setup of the 3 kinds of events:
 * AboveEventAt
