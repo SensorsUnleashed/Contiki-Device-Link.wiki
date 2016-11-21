@@ -1,3 +1,3 @@
 * Sensors Unleashed
-* * Current status
-* * How it works
+    * Current status
+    * How it works
