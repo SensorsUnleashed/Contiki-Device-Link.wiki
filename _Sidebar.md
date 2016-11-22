@@ -11,4 +11,6 @@
     * zb3219PA XBEE Adapter
 * [Debugging](./Debugging)
     * [XDS100v3](./XDS100v3)
+* IPv6 router setup
+    * Netgear R6250
 
