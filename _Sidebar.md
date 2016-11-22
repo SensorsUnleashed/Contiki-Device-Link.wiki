@@ -1,4 +1,5 @@
 * [Sensors Unleashed](./Sensors Unleashed)
+    * Why open source matter
     * Want to join?
     * Current status
 * Contiki
