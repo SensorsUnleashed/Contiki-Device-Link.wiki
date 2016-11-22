@@ -1,4 +1,5 @@
 * [Sensors Unleashed](./Sensors Unleashed)
+    * Want to join?
     * Current status
 * Contiki
     * [APPS: Uart Sensor](Uart Sensor)
