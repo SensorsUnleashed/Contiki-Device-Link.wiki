@@ -13,5 +13,4 @@
 * [Debugging](./Debugging)
     * [XDS100v3](./XDS100v3)
 * IPv6 router setup
-    * Netgear R6250
-
+    * [Netgear R6250](./NetgearR6250_routersetup)
