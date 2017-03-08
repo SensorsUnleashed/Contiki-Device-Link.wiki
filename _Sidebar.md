@@ -12,5 +12,6 @@
     * zb3219PA XBEE Adapter
 * [Debugging](./Debugging)
     * [XDS100v3](./XDS100v3)
+    * Segger J-Link edu
 * IPv6 router setup
     * [Netgear R6250](./NetgearR6250_routersetup)
