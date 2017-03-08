@@ -9,7 +9,12 @@
 * Hardware Platform
     * Design considerations
     * [Future devices](./Future devices)
-    * zb3219PA XBEE Adapter
+    * Radio: zb3219PA XBEE Adapter
+    * Radio: RadioOne
+    * Sensor: Relay board
+    * Sensor: Pulse board
+    * Sensor: Mains detect board
+    * Sensor: Temperature sensor board
 * [Debugging](./Debugging)
     * [XDS100v3](./XDS100v3)
     * Segger J-Link edu
